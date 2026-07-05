@@ -34,7 +34,7 @@ See [docs/your-files.md] for more.
 
 Links:
 
-- [ml_01_case.ipynb](notebooks/ml_01_case.ipynb)
+- [ml_01_arnold.ipynb](notebooks/ml_01_arnold.ipynb)
 
 ## Working Files
 
@@ -123,7 +123,7 @@ uvx pre-commit run --all-files
 uvx pre-commit run --all-files
 
 # run the example module to verify the environment (.venv/)
-uv run python -m mlstudio.app_case
+uv run python -m mlstudio.app_arnold
 
 # run common chores: format, lint, run checks and tests...
 uv run ruff format .
