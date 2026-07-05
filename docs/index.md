@@ -28,51 +28,31 @@ Describe your small technical modification to the example project.
 Include:
 
 - What you changed
-- Why you chose that change
-- How you verified that it worked
+    1. I made duplicates of the datasets, data analysis and machine learning python scripts, and the jupyter notebook.
+    2. I then focused on the duplicated jupyter notebook to make the following changes:
+       1. Change the dataset from "penguins" to "hours_scores_arnold".
+       2. Change the focus of the project from a classification problem to a regression problem.
+       3. Introduce the use of file path in the jupyter notebook whereas the example project was using library provided data.
+       4. Change the content of the custom narrative,custom conclusion and Next Steps section.
+- Why you chose that change: Chose these chnages due to time constraints.
+- How you verified that it worked: By inspecting the project.log file and the results in my jupyter notebook.
 - What result, output, chart, metric, or behavior confirmed the change
+     1. Information on the shape of my data.
+     2. Information on the change in problem type.
+     3. Information in log file indicating project was executed successfully.
 
 Compared with the example project,
 explain what is different and why the change matters.
+The example project used data available with a python library. Changing it to an external dataset allow me
+to explore the use of file paths.
 
 Was it easy, or surprisingly challenging and why do you think so?
+Changes were mostly simple to understand and implement. The problem was keeping track of so many moving parts.
 
 ## Phase 5. Custom Project (OPTIONAL in Module 1)
 
-Describe your custom project.
+For my custom project, I decided to determine whether market capitalization could be predicted using certain features or variables available in a McDonald's financial statement. This dataset was sourced from Kaggle. I chose this dataset because I can relate more to the financial nature of the data. One limitation of the dataset is that it contains a relatively small number of instances (rows).
 
-In Module 1, this includes choosing a dataset, identifying a target,
-and explaining what kind of ML problem it represents.
-
-### Basis and Data
-
-Describe the dataset, input, or example you started with.
-
-Include:
-
-- The original example dataset or input
-- The data source
-- Why you chose it, kept it, or changed it
-- Any important limitations or assumptions
-
-### Modeling Approach
-
-Describe the problem type and approach for this project.
-
-Include:
-
-- Is this supervised or unsupervised and how do you know
-
-### Summary
-
-Summarize your custom project.
-
-Include:
-
-- How you implemented your custom work
-- What results you got
-- What you learned
-- How well you exercised the skills covered in this project
-- What kinds of real problems you could apply these skills to in the future
-
-Display at least one image or screenshot showing your work.
+All of the features and columns in the dataset were numerical. Since I already had a target variable in mind, I determined that a supervised linear regression model would be the most appropriate choice. I started by exploring the dataset to understand its structure, shape, and contents. I then removed features that, based on my understanding of the data, were not necessary for the analysis. After that, I created a correlation matrix to examine the relationships between the variables.
+![Correlation Matrix](./docs/images/Figure_3.png)
+The next steps were to train and test the model, followed by evaluating its performance. The model performed well, with the MAE and R-squared results indicating good predictive performance. A detailed explanation of each step can be found in **ml_01_arnold.ipynb**.
